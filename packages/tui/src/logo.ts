@@ -37,8 +37,3 @@ export const go = {
     " ╚═════╝ "
   ],
 }
-<<<<<<< HEAD
-
-export const marks = "_^~,"
-=======
->>>>>>> upstream/dev
