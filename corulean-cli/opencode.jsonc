@@ -1,6 +1,9 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "autoupdate": false,
   "telemetry": false,
+  "share": "disabled",
+  "enabled_providers": ["ollama", "vllm"],
   "mcp": {
     "unreal_mcp": {
       "type": "remote",
@@ -11,16 +14,43 @@
   "provider": {
     "vllm": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "Corulean vLLM",
+      "name": "vLLM",
       "options": {
         "baseURL": "http://127.0.0.1:8228/v1"
       },
       "models": {
         "/models/Qwen3.5-9B-NVFP4-FP8KV": {
-          "name": "Corulean 1.0 9B NVFP4",
+          "name": "Corulean 1.0 9b",
           "limit": {
             "context": 56344,
             "output": 8192
+          }
+        }
+      }
+    },
+
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "corulean1.1-27b-iq3_m": {
+          "name": "Corulean 1.1 27b",
+
+          "limit": {
+            "context": 49152,
+            "output": 16384
+          }
+        },
+
+        "corulean1.1-9b-q6_k": {
+          "name": "Corulean 1.1 9b",
+
+          "limit": {
+            "context": 49152,
+            "output": 16384
           }
         }
       }

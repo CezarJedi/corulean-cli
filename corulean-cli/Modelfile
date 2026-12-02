@@ -1,0 +1,4 @@
+FROM qwen3.8-27b-iq3_m
+PARAMETER num_ctx 49152
+PARAMETER num_predict 16384
+PARAMETER num_gpu 999
